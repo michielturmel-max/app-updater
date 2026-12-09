@@ -43,6 +43,8 @@ public final class Tracked {
         new Tracked("FilmCraft", "io.github.artcraftandroid.filmcraft",
                 "bearcraft-studios/filmcraft-android", "-android-"),
         new Tracked("ToonCraft", "io.github.artcraftandroid.tooncraft",
-                "bearcraft-studios/tooncraft", "android-arm64")
+                "bearcraft-studios/tooncraft", "android-arm64"),
+        new Tracked("App Updater", "nl.michiel.updater",
+                "michielturmel-max/app-updater", "updater.apk")
     };
 }
