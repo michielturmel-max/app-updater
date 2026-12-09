@@ -76,7 +76,7 @@ De signing key staat in `debug.keystore` (alias `androiddebugkey`, wachtwoord `a
 scripts/release.sh 1.0.1
 ```
 
-Bouwt met `VERSION_NAME=1.0.1`, maakt `dist/updater-1.0.1.apk` en zet een GitHub-release `v1.0.1` met assetnaam `updater.apk` (die naam zoekt de updater zelf). Vereist een geauthenticeerde `gh`.
+Bouwt met `VERSION_NAME=1.0.1`, maakt `updater.apk` en zet een GitHub-release `v1.0.1` met assetnaam `updater.apk` (die naam zoekt de updater zelf). Vereist een geauthenticeerde `gh`.
 
 Een tag zonder streepje na het cijfer werkt het best: `versionMatches()` vergelijkt `1.0.1` met de tag `v1.0.1`; suffixen als `-beta` worden afgekapt.
 

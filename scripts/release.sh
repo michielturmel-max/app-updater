@@ -15,6 +15,7 @@ VERSION_CODE="${VERSION_CODE:-$(date +%s)}" VERSION_NAME="$VERSION" \
   -e VERSION_CODE -e VERSION_NAME -v "$PWD:/work" android-news:build \
   bash /work/scripts/build-apk.sh
 
-cp dist/updater.apk "dist/updater-$VERSION.apk"
-gh release create "v$VERSION" "dist/updater-$VERSION.apk#updater.apk" \
+cp dist/updater.apk /tmp/updater.apk
+gh release create "v$VERSION" "/tmp/updater.apk#updater.apk" \
   --title "v$VERSION" --notes "App Updater v$VERSION"
+rm -f /tmp/updater.apk
